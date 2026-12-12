@@ -1,0 +1,12 @@
+{
+  "modele": "Qwen/Qwen2.5-1.5B-Instruct",
+  "fichier": "data/validation.jsonl",
+  "n": 7,
+  "scores": {
+    "json_valide": 1.0,
+    "categorie": 0.5714285714285714,
+    "priorite": 0.42857142857142855,
+    "bloquant": 0.8571428571428571,
+    "exact": 0.14285714285714285
+  }
+}
