@@ -1,0 +1,16 @@
+# Supports de cours (non versionnés)
+Fine Tuning des LLMs V2.pdf
+finetune_classification.ipynb
+
+# Artefacts d'entraînement (lourds, régénérables)
+adaptateur/
+modele_fusionne/
+checkpoints/
+
+# Environnement Python
+.venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/

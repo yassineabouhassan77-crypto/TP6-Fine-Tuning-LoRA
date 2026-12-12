@@ -1,0 +1,9 @@
+# TP6 - Fine-tuning LoRA de Qwen2.5-1.5B-Instruct
+# Sur Colab, torch est déjà installé avec CUDA : seules les autres lignes sont utiles.
+torch>=2.4
+transformers>=4.56
+peft>=0.17
+trl>=0.23
+datasets>=3.0
+accelerate>=1.0
+matplotlib>=3.8
