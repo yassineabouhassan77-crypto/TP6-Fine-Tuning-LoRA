@@ -1,5 +1,7 @@
 # TP6 — Fine-tuning d'un LLM avec LoRA
 
+**Yassine Abouhassan**
+
 Activité pratique N°6, IA Générative (EMSI, Pr Youssfi)
 
 On adapte **Qwen2.5-1.5B-Instruct** à une tâche de classification avec LoRA. Sur 7 exemples de validation, le modèle passe de **1 à 4 réponses entièrement correctes**, en entraînant seulement 1,18 % des paramètres.
